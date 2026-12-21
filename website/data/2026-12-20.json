@@ -1,0 +1,422 @@
+{
+  "metadata": {
+    "date": "2026-12-20",
+    "title": "World Digest — December 20, 2026",
+    "summary": "The Senate passed AI chip export controls, sending stocks lower as Nvidia pivoted to renting servers for $5 per GPU-hour, while Starship’s launch aborted on a fuel leak.",
+    "generatedAt": "2026-12-21T00:24:32Z"
+  },
+  "sections": [
+    {
+      "id": "major-events",
+      "title": "Major Events",
+      "content": "<h3>Senate Passes AI Chip Export Controls Amid Nvidia Scandal</h3>\n<p>The Senate approved legislation tightening AI chip export controls, sending it to the House following Nvidia investigations. <a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNSlBMeVdRTERMd1AtVnJTMEFlSHJ3Z0JwOFo2bGhMby11V0xtUWtzSzZ3UGxiT0pBVVlfc045d19sakEtaVZXb2RKNDIwcmFIVVpZZE9XRjFuVXo0QzJzaDZPUzRnMzdQaThyeHAwUFRncUZNNWkycjJXT0x6dkxhQ21QYVU1ZFlPaTR5ckFvRWlWNkkydEt1a01HRmphZ9IBowFBVV95cUxORGNHUkhkZXl1aWZzYW9WNFlIdlF0bGwtMFQwT1Q2OUp5R3RLQjk1WUtxck9fcG85enA1UFpPRUJYM2pSOW9fSzdpbDhYWU5tQ0lQc08xVzEwOEF6eDZLTHQzekJoZXE4a0RhOFZSZWNHTEN1RGFQVXNYUXphQzJxRHFRbmx2eGZHTFhybE84YmhadHlPWGZkSEZJemVPUDFxRjVn?oc=5\" rel=\"noopener noreferrer\">CNBC</a></p>\n<h3>Defense Bill Fails for First Time in Six Decades</h3>\n<p>Congress failed to advance the annual defense policy bill, breaking a 60-year streak amid disputes over provisions. <a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxPaU83d2x1XzZkalE3d0NSOURvS0dUOEwyUGs4c0NLN0ZnSy1TSnVEeW9TZDRSclJOUFVtVWFnMEtIZi1mR0lMWlJmYklhcllUSGF2UVdkQTRmWXV6M0xnSGFTandLWUlOSEtBUWFJVjRzQi1iVUhDblJhb3l0V0ZRWnkyZ3rSAYoBQVVfeXFMTktybmZMdzFCaktyMXhsaFhrYlkxeUYybE1HZktVckRQWTVvMjRsVGJrVjlzNkRMR0RRcUh2SlhCTzhncmR0djhHQTNpb1B0UjRGUDdDMTQwOTJMSEVQLXpic0NqRVF5VTJJQjcxakhjbWYwcnV0Rm9PWTNIUU1zVmpZX2JrQVNHdkRn?oc=5\" rel=\"noopener noreferrer\">CNBC</a></p>\n<h3>Trump Sued Over Lake Ontario Renaming</h3>\n<p>New York local governments sued Trump over renaming Lake Ontario “Lake America,” calling it retaliatory. <a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxOOWxPcnBzRGE3WFU4TGFyX3BGLTBTWWItMnNtMkhDNzVYTzFuSzlhdVJNY2RiSHhZLXd2VnpPQXNFLWlWNHBDd3BvX3ZOMFpDZWlSdEpmSHk4bXU5QnlnV0RHVWUzMXNVaVFLUlI4QkNUbXJ0LUhpRU9qanpZWWFCbkZMZnVCbmJnVU8yMGhnLWc0NWNnUTRnbHpkRXlTMzRuX0xBLTJPM2hOYmNt0gGyAUFVX3lxTE1rR0htSFpNbW9jRExRSWotVk1TMEJoa3N4aDd3eHl6cWxMdk9USW1nS1I4Z09hRUlNd0thb3VDVnZDcmJPWlk0eXRNbTAwMWNjMnlpLTNaendCZ0lHNVRIeHpEeHljUW9wdG1IVXVBQzBFWEl1Zl9VUmFaOVNqbHRWVi1GLTFGZUNJVDV2ZGNZbzcycHpuVGhOY1JDQURXYTJ5UFZDZDZvZGFnUGhBd3I4ZHc?oc=5\" rel=\"noopener noreferrer\">Al Jazeera</a></p>\n<h3>Vance Booed at Conservative Conference</h3>\n<p>JD Vance faced heckling at a TPUSA event, highlighting divisions among young conservatives over his leadership. <a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxPMi1IYUxsQkJKQmZtZEgwbUZaakRzR3Z2UjMwdUJkYXZGWDB4ZFFQY2taWkVvczA5Zlg3NldnQ3dpSlJ5QkF3UHZHUWI0WUtEVVlXV0hkbXJKN0NnQi1Ma2xGUUdiQWpsYkt0eTNLNUJISEhUTXFjVnNVdHNOT3M1VnFUSjYzMFlhOVFxb01YNUU3Wkx0MFdiYg?oc=5\" rel=\"noopener noreferrer\">The New York Times</a></p>\n<h3>Starship Launch Aborted Due to Fuel Leak</h3>\n<p>SpaceX postponed Starship Flight 16 after a launchpad fuel leak, with a new attempt set for Dec. 21. <a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxQRXl1LTNieGp4Q1NHR1JzZDgyclF4YmJYajcybU1FcVA4bVU5Zkc1S0ZGWVVrdTBLQi1JVXYxMVRIc2F2ckkwZC1kQWdJTl9aaGotQVRiV21LT2ExaWF4ZWRCN2o1MFNUcnZQVmstY1VFajBFbzhOenIzX0QyRDUyNkduRWtIdzR3WFpjTGotVGMzOU1HRkFNdlhsLXk0REFYLVFDNEF2NlNzc3luWGZacDFrd2x6MzQyUEgzVDBrVnVMeXZj?oc=5\" rel=\"noopener noreferrer\">Space</a></p>",
+      "order": 0
+    },
+    {
+      "id": "political-news",
+      "title": "Political News",
+      "content": "<h3>Global Politics</h3>\n<ul>\n<li>Senate Majority Leader Tim Scott questioned whether Commerce Secretary Howard Lutnick gave \"the whole truth\" about chip diversions to China <a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxQNDkxN0JlRE1UU01KWE40ZzNuOFhPT3J6Yl9iX3V4RS1rNV9PYXBrOWkzYWNKLXdEVzRJbmp3Ri15VDhELUpIbUNQbVZFc19CV1Fua1Z4Z0ZqSDRzV2F0TjNlV1BWOU5uU1BEbjZNY1llUi1mTDBEOENzREdpSGtmSy12aW9jdHFWZlJ4eTM4NNIBlAFBVV95cUxOb0Z0eWdIUjhiejVtVEFIWnRuTFdITnJsU2tLYUM4Q0R3ejdoSVh3WEs3X0N5aGdmS245bzNha0Z6U3JXSnQyaE5MRnhXczNPR19kREpkaTVTelVwX2pJOG5PMVlseXVKZlNoVXNNdTEwcFYtMTliUGo3Vjl1cktCc3o5aGdKcnNzMnlRQkpPY2dweWUw?oc=5\" rel=\"noopener noreferrer\">The Hill</a>. A summer of Nvidia scandals culminated in the unanimous passage of the Banks’ Overwatch Act tightening AI chip export controls <a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxNakFKVnhqTUIyWUlJbkN2WWY1LXA0bXR5dHB5R2dTOTFoYk9maEYtNV9DTE1UTUh4VHd5OWNUSThCY1ZSMkpFeDNteWtHQ1NDcTRsQ1NuRjkyRUlLWjB3SjE3ZUkxcXFqek9UQ2pvYXlwb2RSUmVUVS1DQnFYMFRDeEpnSUMxOXhYTHfSAY8BQVVfeXFMTnVRZ28tUmYzVmFaUlRZUmduQVE2XzJHRFJNUU9nb0hUX1FEQk4xSjhfODNIbTBFQmUxdElfRjNVd2N5ekVHQXdoTE1jZkk1QUdKWi1Wak1HU1IxNUYxN0pfM0E2V3g2X1RzRXBYY1ZJSDdZTjFVa3JNci1KenhfXzZQREVFUXh1MkxkaDhzLXM?oc=5\" rel=\"noopener noreferrer\">WANE 15</a>.</li>\n</ul>\n<h3>Middle East &amp; Europe</h3>\n<p>Tens of thousands of Hezbollah supporters staged their largest anti-government protest in Beirut, leaving one dead <a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1cHNWTUNuSzdxQ0VjQzdUaHNZMWszWkJHRXl1d3FHUFpmQ2l0Zkh3OElPOWxaZGlGZ0NENGRwcHQwbjdjTndXTGlLLU43WkpMUWdsVm93RlRBN3M?oc=5\" rel=\"noopener noreferrer\">BBC</a>. A fourth baby died of hypothermia in Gaza amid winter storms <a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxQX1Nqb3VfOUw2YWppSS1mZ0l3aHZLNzdyZjRTRTZmSFV2UG8zTGZ3eHVhaFBNb2p0aVNZVjZqbWpBMXZtRGVObGxKNjkyV0gtUHE1cXR4cGp0TE1uMENjaTVQazh0RUk3emJOcDFRbGZlQmJaSU5ucTJmWVZ3Z3FHN21NNU5mTkxrdkE3Zl8teEM5WUtiWlI4QWJtWUIzdW5RWklJSXNKUE0wek5fLTJPODdMMnhHUzhsU3NiX0V0WmIxNzJv?oc=5\" rel=\"noopener noreferrer\">AP News</a>. Russia killed four in Ukraine as Kyiv struck Crimea's Kerch Bridge <a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxOaFBJc1JqMU52d09EeXJENTFqUURiYkpzb1NVcUMwckYzeDRsa1FKWVplTzZCb3c0Mktack94MENoMG10eC16NGhqaHlnNE9odS1aeWZxMHBFZ0RrUGJSdkdBODkxX3BJdGJ1MHlERk5TRHVqX3A0YXhwU3NnMWxRamI2SXJSaHlmZTF4c3BwRkpWcno5Z0ZSZWlmVUFsaGJwRUhIcUEwRQ?oc=5\" rel=\"noopener noreferrer\">AP News</a>.</p>",
+      "order": 1
+    },
+    {
+      "id": "financial-news",
+      "title": "Financial News",
+      "content": "<h3>Markets Slide as Senate Passes AI Export Curbs; Nvidia Unveils Rental Model</h3>\n<p>Stocks face a rocky path to 2027 gains as AI debt fears mount <a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZjRGNWxOUDNIOXoyUTEtazZoajlUajBlekp4dGNUYndiUlVsWmhIU09jTDdfS2JlTi1DQ1hYVjV5Ynpoa2FnWEUySXJROFM3U2dVREw3UjRZeWM2OEstUW05NG04aXBOVG9CTTRwczJiZ1hqWkZPUTN4cGtraUdWbE1icHRVZnRMOWUtUGtWVTczcTVBRnFOeE43em03RUdSeUtfSjVORjRVbmMySk03Z0NfUTJxWHRF?oc=5\" rel=\"noopener noreferrer\">Bloomberg</a> <a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxOZHkwMVd0SlJpZlNJNmZma0xKdG53S0duaFJmbldJcXFfVWxZSWlHVGdWVElqQ09tOXR6UVl5WFdhUnN6QXBBWUlENzJwNXdRTW5Gb3M3eE5Gc3I4VHhTMWJJZ1d1YVZUa19Ja2Y1QVdmYThtWmFsVlNtMHhyT19CMS1qTURNaEdoN2t0S0xWMDN0ZVQwcTJPZGU5YXNSd1pfaTdRdThMZEw5bW9M?oc=5\" rel=\"noopener noreferrer\">The Washington Post</a>. The Senate approved AI chip export control bills, sending them to the House amid the Nvidia scandal <a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNSlBMeVdRTERMd1AtVnJTMEFlSHJ3Z0JwOFo2bGhMby11V0xtUWtzSzZ3UGxiT0pBVVlfc045d19sakEtaVZXb2RKNDIwcmFIVVpZZE9XRjFuVXo0QzJzaDZPUzRnMzdQaThyeHAwUFRncUZNNWkycjJXT0x6dkxhQ21QYVU1ZFlPaTR5ckFvRWlWNkkydEt1a01HRmphZ9IBowFBVV95cUxORGNHUkhkZXl1aWZzYW9WNFlIdlF0bGwtMFQwT1Q2OUp5R3RLQjk1WUtxck9fcG85enA1UFpPRUJYM2pSOW9fSzdpbDhYWU5tQ0lQc08xVzEwOEF6eDZLTHQzekJoZXE4a0RhOFZSZWNHTEN1RGFQVXNYUXphQzJxRHFRbmx2eGZHTFhybE84YmhadHlPWGZkSEZJemVPUDFxRjVn?oc=5\" rel=\"noopener noreferrer\">CNBC</a>. Nvidia responded by unveiling a revenue-sharing model, renting AI servers for $5 per GPU-hour to curb smuggling <a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNV29pd1JSUmxXUHhtUThoTWVqVnZVMXJpSEdMRDRKTFlvSnY3cGtjSkp1V3NreTMxYy1iekRlb3lxcVJYaWlMMTNIVndkb21tbWpUblRTMkI5VGp2dWUxOFV0VjJ0azN2TFg5b2RpSWtEZlR2Z3NNWEpVN0liamNsUkxaTm9MRXRJWnZiOUhPWVhFVkU4THc?oc=5\" rel=\"noopener noreferrer\">Yahoo Finance</a>. OpenAI faces harsher lender demands <a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxOTldDUXdEdzBLMDRtR1YxbDJzc0VVMkV6bGZYWjVVZ05XQjl3Q0Nzbnh6SDg4QTJZa2dPZnBnOTZIeS1iX29oVkNZczhfM3psN2JWbVc3SUdBQ0lTUG93ZllxRHRWaUl1LXpvREdta3QyM20zUjNHOG9WMC1XZ09XQzdLMHc?oc=5\" rel=\"noopener noreferrer\">Financial Times</a>. Gas fell to $3.34, the lowest since March <a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRjJ2X3BjbTRmQzB2Ti1IY1Q1dVk3amdIUVV1RVBZSEt6TGNVdTNySGtRblhNR0F0QWhIWEZlTGZObkUzbnVjR2VZU0hMQWl2ZGVHMnpCLXlmcDE3cFE2dFByUlQ5UFFlaExTNi1paW9ONXNNNDEtYTBuWld2Nzd2UDVZR05HZXFJU2tOUGt2UHhyX0xiRnBCV3BYRk5CMGhoUllmb05kb3rSAa4BQVVfeXFMUEUyXzd3cVFoYXdNLW1QTmw4aWc0bnNsdjZ3Zk5QT1NPeDdhX19UbE9jMUFVTHU5NUl6WHlZSGNKaVZJbWxsdXo2WUQyTGtkeXZYM1ZualMtNHFqZXF6Rkp0cGRic1A4ZjF1ZHlzeVdYUjVteEFPRDM2RGloRlQ1WHl6R3B1NF80UzFyNzl0R1NQZVM4b0dsLXl4a0t5TktEd0lGYVBCQ3R1T0FyWTR3?oc=5\" rel=\"noopener noreferrer\">Fox Business</a>. Micron's earnings beat was overshadowed by consumer weakness <a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNjg4LU9FMmJ0aDEwX1BiMjVDVkU0Rlp4U2dFN0ZUNU1UamdWSjMwUDdocGFCT3V3THFWUGZBZGp2WmpOU2JTUXdKbllHOGdIdk04aXlTQVRnRTVjdDUzSFdVZDBUeElndnRoZGpWaEFERk8yc20tUXl0OUFwZEJRUm50cm1EVWgtTnBMSHR2dHZXaERieHJkRzJ2Sjh0UUJJU2lGNmtWVXQyMHI2dFVIMFdpcktFYUxFdlA3SmI5NGRPcE5oUlRsUUhNcVFRUENT?oc=5\" rel=\"noopener noreferrer\">TheStreet</a>. China plans more proactive fiscal policy for 2027 <a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxQeTJWdWU5dm1wMVQ2c2JoYTZGWjBldks3aUFUWkI0QjJFcnp0Q2dRdG5aZ2lTbFRBNUhyTFhncWRwMHQzcTk1aUc4TGdsSmpTUkwyMFBfRXVxcEY0YlhFb2pKSDlZZXJCeDNGVVZlM1hyX2lua3dUTDRTMnkwMmp4enpNWTk5SjRDVnJwZXhrSDRQVUl5Y1ZhYjdKbUMzdm9fRHZjUnkxZlEzazJSS1ZV?oc=5\" rel=\"noopener noreferrer\">Bloomberg.com</a>.</p>",
+      "order": 2
+    },
+    {
+      "id": "tech-news",
+      "title": "Tech News",
+      "content": "<h3>Epic Sparks AI Fight, Diamond Shock Study, GTA VI Banned in Iran, Siri Agents</h3>\n<p>Epic Games will ban AI training on its products, an ironic pivot as its COO claims GTA VI’s features aren’t beyond AI’s reach <a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE5xcnRONEpROUwzZ1RpeFZKRTk4MmdjX29JSGRuNW9heVBaZ0pkWnFuRmJRUm10Y0pZUGFSYmRKa2kwSFowcloyRGsyWVdmWkF2d1V1U3U2clBfTjFwbEdhdXd3czlrb0dMNkRnc2FGUGR3Mko4cE9CUVg5TQ?oc=5\" rel=\"noopener noreferrer\">Polygon.com</a>. Separately, Texas A&amp;M and Rice researchers fired projectiles at ~6,500 mph into diamond composites, transforming parts into graphite in microseconds <a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWGZKLTdTN2g5cDBobHNyNUpHOThPdVc5ZkxqSDJHM0JtTWk3Rkp4NXVEREpLel9Da25vdkFkSjloNnJVaDJSTVFvRDR2V0RrV2lveUd4VERKbjNnX0t3amNuZFBsU0VOSFlzc241Y1Y0MUZrbUlWejl1eVBZT2IxblRkamp1X0dTSDZiMVg3Z3BZZkkzWHNEb0pDY3pkVjlwYV9BNGlTRTIyZw?oc=5\" rel=\"noopener noreferrer\">Yahoo</a>. Iran banned GTA VI over violence, nudity, and drug use <a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxON1BfMnNNRzhvV1lBTTRYc1NVOGNjV0lPQ2IxU21qRmxwQTZWZzF2elVoSjlVMmRWVEZsM0ZVTHFUWFgwSXYtLVo4NE5rRlZfbndIQ3JVZThUTVFtMkY3U1V5TXpFY3pDek90VWZzcEJyWGpwRjJkUmRBYWNNc1ppWEdYSkUzeXJIV2YwUTVhbjUwNWJpdUNxS0d1SmzSAaIBQVVfeXFMTnN1QTJKUVhzcFlDMnhKUTczcEZNTDRwMHZ3anFmc2RxM3lGLUIzclYwUDNCQ2FRNTV5QWxDbWttT1dZN0hlSEZQUEJZY0dwQ0FIVmpaOVdLYnUyQk1XODllMTE3SmpCNzNwN2dWQVhTMl9QSjhpSHh3M3kwRDBOUzVHOWRLT0RxVmF4Q2tuQnQ4akd3YjA4YmdjMGVZVGI5Qlp3?oc=5\" rel=\"noopener noreferrer\">The Times of Israel</a>. Apple is recruiting engineers to build on-device Siri AI agents <a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5hRnd6cWFtRHN6YTNEWUlOR2taZW5TTHZCa29kd2djeVJPdEdxUmY5WUdxSmRyNUxmRkhnMVdxVU1fT0lFZXhKbXl1dDg0eDZ5RjAtYnQ5TlRCem9xRFNsXzk5bm83cm5VZS1Cb1RZZw?oc=5\" rel=\"noopener noreferrer\">9to5Mac</a>.</p>",
+      "order": 3
+    },
+    {
+      "id": "entertainment-news",
+      "title": "Entertainment News",
+      "content": "<h3>Entertainment</h3>\n<p>‘Avengers: Doomsday’ smashed box office records with a $365M domestic opening despite poor reviews, in a record-breaking “Dunesday” showdown with ‘Dune: Part Three’ <a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeDNrb2k4dVJLMDY2VnNxSTk4WDQ4b2t1akNyZEVNcVBJb0dsaXZBZFdjSEJYWXBfeU1nZmdfZ19Fdk9MRWFQVHJTSmhwSHQ1YVdyQzdqbHQycU1DcUFrOXZTaU1JNEpnT3drVXJ1TndYVnBxQnFRZGttNmMzbVpDNWxtdE9pZFB3cmZYbVRta0tjRmN1TkZudV9Dd3VLcEhXWTRRX0Y0c1Q?oc=5\" rel=\"noopener noreferrer\">Variety</a> <a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxORHpyUDUwS1J1T0ItejR5bzJHcmxhUDZLYmZWb0ZsblI2UnZUNFNEQU1EWFdYcHd0eVhVVFVxMlBIQjJyTGZMLVF6bnR6M2ZxenhENm82Y09COWhhcV9BWjkwcHI0R0puQnhtcHJ0dFI4ZGl1MW5vRDgzRGNNaTA0d1NKdTRueXRibVVnTlNJWmtnSGs?oc=5\" rel=\"noopener noreferrer\">Reuters</a>. Timothée Chalamet closed ‘SNL’ with an AI guardrails plea <a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxOMTJHNkRJdjh5UzBDWDZNd2RON3k1UGFnYXhjdTNXbVVFT2NCT21KQWNQZkxIcVYyLTBJYnhmaGx5bF9zbFppYjlsbVBmWEJwZkkwSnpQTkNyT1htX3NYamZLQUpUT3JFZEdtdzF1aUxmckhFNC03T3J4TXJFMWpSZUdwT1l6YnlkaXBwQjVoaUZpUWxMTkh1YQ?oc=5\" rel=\"noopener noreferrer\">TechCrunch</a>, while China cancelled ‘Dune: Part Three’ screenings over a Dalai Lama link <a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZTlsNmFVYXVQT0tGVUpuQkFQanNRZzVFS0gtSGZZQnNKMk9aaTlIRkdNdG9Id1dtby02ZVJYUm9SNXVGSm5Qb1c3RXlWenp6cEFXb01DTXZZaG8tZDhndXBRLU1hcUNlZDRRWnJPWGhhZmlaMWl0YXI2Z1hod081UHRfUjN1SU1zYlU2UTJPQjBEUXA1Wm5vUHhVYVFoaHZsd2xZcUlJc2s4Wm9mSGlZaGlVelY4cTY2UGxibVMta3ROOE42X0x0Z1QxandaSGFoT1BNbG93?oc=5\" rel=\"noopener noreferrer\">Reuters</a>. Actress Geneviève Bujold died at 84 <a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE1FZnhvOHZBaUdUN1pJazcxb3p4Ti04cEg0MXhYYVZxX0o0LWNBTGR4NzV0Tm9vaUZMeVNfTHQxXzFnd3lQdWdqT2J3TDdUQUVDVDdOWGc5RmlfR2lRQVZkV2x3UW83bXNrWEt6RmlWV1pIbXBTVlA4?oc=5\" rel=\"noopener noreferrer\">The New York Times</a>.</p>",
+      "order": 4
+    },
+    {
+      "id": "sports",
+      "title": "Sports",
+      "content": "<h3>Football</h3>\n<ul>\n<li><strong>Texas 44, Boise State 18</strong> — Manning and Wingo power No. 5 Texas over No. 12 Boise State in the CFP first round <a href=\"https://www.espn.com/college-football/game/_/gameId/401874297/boise-st-texas\" rel=\"noopener noreferrer\">ESPN</a>.</li>\n<li><strong>Miami 35, Texas Tech 33 (2OT)</strong> — The Hurricanes pulled off a double-overtime CFP win; Thomas Castellanos came up one play short <a href=\"https://www.espn.com/college-football/game/_/gameId/401874298/texas-tech-miami\" rel=\"noopener noreferrer\">ESPN</a> <a href=\"https://www.espn.com/college-football/story/_/id/50836154/thomas-castellanos-texas-tech-suffer-heartbreak-cfp-loss-miami\" rel=\"noopener noreferrer\">ESPN</a>.</li>\n<li><strong>Buffalo 34, Chicago 28</strong> — Josh Allen throws 4 TDs as the Bills clinch the AFC East <a href=\"https://www.espn.com/nfl/game/_/gameId/401873126/bears-bills\" rel=\"noopener noreferrer\">ESPN</a>.</li>\n<li><strong>Jacksonville 16, Houston 10</strong> — The Jaguars grind out a win to clinch a second straight AFC South title <a href=\"https://www.espn.com/nfl/game/_/gameId/401873132/jaguars-texans\" rel=\"noopener noreferrer\">ESPN</a>.</li>\n</ul>\n<h3>Hockey</h3>\n<ul>\n<li><strong>Ottawa 5, Chicago 2</strong> — Drake Batherson scores twice to spark a Senators win and a Global Series split in Germany <a href=\"https://www.espn.com/nhl/game/_/gameId/401891811/senators-blackhawks\" rel=\"noopener noreferrer\">ESPN</a> <a href=\"http://www.espn.com/nhl/recap?gameId=401891811\" rel=\"noopener noreferrer\">ESPN</a>.</li>\n<li>Connor McDavid became the first player since Mario Lemieux (1992-93) to reach 80 points before the holidays <a href=\"https://www.espn.com/nhl/story/_/id/50838636/connor-mcdavid-1st-80-points-holidays-lemieux\" rel=\"noopener noreferrer\">ESPN</a>.</li>\n</ul>\n<h3>Basketball</h3>\n<ul>\n<li>Grizzlies rookie Cameron Boozer nears return from an ankle injury <a href=\"https://www.espn.com/nba/story/_/id/50840353/grizzlies-rookie-boozer-verge-return-ankle-injury\" rel=\"noopener noreferrer\">ESPN</a>.</li>\n</ul>\n<h3>Soccer</h3>\n<ul>\n<li>Man United will be bottom at Christmas for the first time since 1936 after a defeat at Arsenal <a href=\"https://www.espn.com/video/clip/_/id/50840730/bottom-christmas-disaster-man-united\" rel=\"noopener noreferrer\">ESPN</a> <a href=\"https://www.espn.com/soccer/story/_/id/50839437/manchester-united-lose-arsenal-bottom-table\" rel=\"noopener noreferrer\">ESPN</a>.</li>\n</ul>",
+      "order": 5
+    },
+    {
+      "id": "music-releases",
+      "title": "Music Releases",
+      "content": "<h3>Albums &amp; EPs</h3>\n<ul>\n<li><strong>Phoebe Bridgers — lost demos</strong> <a href=\"https://open.spotify.com/album/3AO7dqUqtTZmvVGx4MoFq0\" rel=\"noopener noreferrer\">Spotify</a> — A 47-track archive release, a major deep-dive for fans of the indie singer-songwriter.</li>\n<li><strong>Jeezy — Abominable</strong> <a href=\"https://open.spotify.com/album/7zpGwx2CIFkr5Ac54Htiw0\" rel=\"noopener noreferrer\">Spotify</a> — The veteran Atlanta rapper returns with a compact 10-track project.</li>\n<li><strong>Stray Kids — SKZ-REPLAY 2026 Pt.2</strong> <a href=\"https://open.spotify.com/album/2ay9eYq6jeYv76mGoyw7gA\" rel=\"noopener noreferrer\">Spotify</a> — The K-pop act’s second installment of solo and unit tracks.</li>\n<li><strong>Choir of King's College, Cambridge — A Winter's Night</strong> <a href=\"https://open.spotify.com/album/4kYdJ9TUmsorwLsT3zZfqJ\" rel=\"noopener noreferrer\">Spotify</a> — A 53-track seasonal choral collection, one of several Christmas releases from the renowned choir [4–8].</li>\n</ul>\n<h3>Singles</h3>\n<ul>\n<li><strong>Bonez MC, RAF Camora, Maxwell — CHAMPIONS</strong> <a href=\"https://open.spotify.com/album/1TN3P0FCzYDMXwUFfrJKtu\" rel=\"noopener noreferrer\">Spotify</a> — New collaborative track from the German hip-hop heavyweights.</li>\n<li><strong>Snoop Dogg — Oh Christmas Trees</strong> <a href=\"https://open.spotify.com/album/0WehLDwwTbr13mUcQuBZNr\" rel=\"noopener noreferrer\">Spotify</a> — The rap legend puts a holiday spin on his catalogue, despite being listed as an album.</li>\n<li><strong>Tupay, Chaqueño Palavecino — Horneros en Mi Ventana</strong> <a href=\"https://open.spotify.com/album/0yVeaF0RbrwmTRl9lJYS8K\" rel=\"noopener noreferrer\">Spotify</a> — A cross-generational Argentine folk pairing.</li>\n</ul>",
+      "order": 6
+    },
+    {
+      "id": "stock-analysis",
+      "title": "Stock Analysis",
+      "content": "<h3>IPOs</h3>\n<p>No recent pricings or upcoming listings are noted in the provided calendar beyond the Dec 14–18 window, which listed Agassi Sports (AASE), Football Manager SPAC (FBLL), LIS Technologies (LIS), ConnectM (CNTM), KAT Construction (KATX), Fairmount Biotech (FFM), and TORM (TRMD) <a href=\"https://finance.yahoo.com/quote/AASE\" rel=\"noopener noreferrer\">Yahoo Finance</a> <a href=\"https://finance.yahoo.com/quote/FBLL\" rel=\"noopener noreferrer\">Yahoo Finance</a> <a href=\"https://finance.yahoo.com/quote/LIS\" rel=\"noopener noreferrer\">Yahoo Finance</a> <a href=\"https://finance.yahoo.com/quote/CNTM\" rel=\"noopener noreferrer\">Yahoo Finance</a> <a href=\"https://finance.yahoo.com/quote/KATX\" rel=\"noopener noreferrer\">Yahoo Finance</a> <a href=\"https://finance.yahoo.com/quote/FFM\" rel=\"noopener noreferrer\">Yahoo Finance</a> <a href=\"https://finance.yahoo.com/quote/TRMD\" rel=\"noopener noreferrer\">Yahoo Finance</a>.</p>\n<h3>Major Indices</h3>\n<p>Stocks rallied broadly: S&amp;P 500 +1.46% to 7,301.33, Nasdaq +1.92%, Dow +1.23%, Russell 2000 +0.72% <a href=\"https://finance.yahoo.com/markets/\" rel=\"noopener noreferrer\">Yahoo Finance</a>. The VIX plunged 14.67% to 17.39, signaling eased volatility <a href=\"https://finance.yahoo.com/markets/\" rel=\"noopener noreferrer\">Yahoo Finance</a>.</p>\n<h3>Sectors</h3>\n<p>Communication Services led (+2.58%), followed by Energy (+2.32%) and Consumer Discretionary (+2.00%) <a href=\"https://finance.yahoo.com/markets/\" rel=\"noopener noreferrer\">Yahoo Finance</a>. Health Care lagged (+0.13%), with Real Estate (+0.20%) also weak <a href=\"https://finance.yahoo.com/markets/\" rel=\"noopener noreferrer\">Yahoo Finance</a>.</p>\n<h3>Major Stocks</h3>\n<p>Tesla surged +4.60% to $393.33; Microsoft +2.95%, Apple +2.75%, Nvidia +2.50% <a href=\"https://finance.yahoo.com/markets/\" rel=\"noopener noreferrer\">Yahoo Finance</a>. Broadcom lagged at +0.51% <a href=\"https://finance.yahoo.com/markets/\" rel=\"noopener noreferrer\">Yahoo Finance</a>.</p>\n<h3>Notable Movers</h3>\n<p>Liberty Global jumped +22.3% <a href=\"https://finance.yahoo.com/quote/LBTYB\" rel=\"noopener noreferrer\">Yahoo Finance</a>, Rigetti +17.4% <a href=\"https://finance.yahoo.com/quote/RGTI\" rel=\"noopener noreferrer\">Yahoo Finance</a>. Praxis Precision fell -13.1% <a href=\"https://finance.yahoo.com/quote/PRAX\" rel=\"noopener noreferrer\">Yahoo Finance</a>, Nike -6.6% <a href=\"https://finance.yahoo.com/quote/NKE\" rel=\"noopener noreferrer\">Yahoo Finance</a>. Most active: Nvidia and Apple <a href=\"https://finance.yahoo.com/quote/NVDA\" rel=\"noopener noreferrer\">Yahoo Finance</a> <a href=\"https://finance.yahoo.com/quote/AAPL\" rel=\"noopener noreferrer\">Yahoo Finance</a>.</p>\n<h3>Rates &amp; Commodities</h3>\n<p>10-year yield rose to 4.98% (+0.16%) <a href=\"https://finance.yahoo.com/markets/\" rel=\"noopener noreferrer\">Yahoo Finance</a>. Oil edged down to $81.18 <a href=\"https://finance.yahoo.com/markets/\" rel=\"noopener noreferrer\">Yahoo Finance</a>; gold +0.35% to $3,690.70; bitcoin +2.94% to $47,046.84 <a href=\"https://finance.yahoo.com/markets/\" rel=\"noopener noreferrer\">Yahoo Finance</a>.</p>",
+      "order": 7,
+      "charts": [
+        {
+          "group": "Indices",
+          "label": "S&P 500",
+          "symbol": "^GSPC",
+          "change": 1.46,
+          "closes": [
+            7046.57,
+            7066.17,
+            6984.58,
+            6893.46,
+            6974.08,
+            7196.6,
+            7301.33
+          ]
+        },
+        {
+          "group": "Indices",
+          "label": "Dow Jones Industrial Average",
+          "symbol": "^DJI",
+          "change": 1.23,
+          "closes": [
+            49148.59,
+            48993.88,
+            48499.55,
+            47713.51,
+            47916.42,
+            48973.79,
+            49574.63
+          ]
+        },
+        {
+          "group": "Indices",
+          "label": "Nasdaq Composite",
+          "symbol": "^IXIC",
+          "change": 1.92,
+          "closes": [
+            23334.34,
+            23587.96,
+            23308.75,
+            23106.43,
+            23448.5,
+            24420.18,
+            24888.18
+          ]
+        },
+        {
+          "group": "Indices",
+          "label": "Russell 2000",
+          "symbol": "^RUT",
+          "change": 0.72,
+          "closes": [
+            2653.03,
+            2646.16,
+            2620.58,
+            2585.55,
+            2606.77,
+            2667.86,
+            2687.17
+          ]
+        },
+        {
+          "group": "Indices",
+          "label": "VIX",
+          "symbol": "^VIX",
+          "change": -14.67,
+          "closes": [
+            26.23,
+            23.25,
+            24.61,
+            25.4,
+            23.77,
+            20.38,
+            17.39
+          ]
+        },
+        {
+          "group": "Sectors",
+          "label": "Technology",
+          "symbol": "XLK",
+          "change": 1.69,
+          "closes": [
+            154.2,
+            156.07,
+            153.19,
+            152.0,
+            156.54,
+            165.48,
+            168.27
+          ]
+        },
+        {
+          "group": "Sectors",
+          "label": "Financials",
+          "symbol": "XLF",
+          "change": 1.22,
+          "closes": [
+            54.67,
+            54.31,
+            53.66,
+            52.81,
+            53.17,
+            54.25,
+            54.91
+          ]
+        },
+        {
+          "group": "Sectors",
+          "label": "Energy",
+          "symbol": "XLE",
+          "change": 2.32,
+          "closes": [
+            61.79,
+            58.82,
+            58.28,
+            56.96,
+            57.19,
+            58.69,
+            60.05
+          ]
+        },
+        {
+          "group": "Sectors",
+          "label": "Health Care",
+          "symbol": "XLV",
+          "change": 0.13,
+          "closes": [
+            179.64,
+            179.46,
+            178.4,
+            175.89,
+            176.34,
+            177.8,
+            178.04
+          ]
+        },
+        {
+          "group": "Sectors",
+          "label": "Consumer Discretionary",
+          "symbol": "XLY",
+          "change": 2.0,
+          "closes": [
+            114.36,
+            115.27,
+            115.43,
+            113.66,
+            113.33,
+            115.36,
+            117.67
+          ]
+        },
+        {
+          "group": "Sectors",
+          "label": "Consumer Staples",
+          "symbol": "XLP",
+          "change": 1.27,
+          "closes": [
+            89.91,
+            89.28,
+            89.05,
+            87.9,
+            87.72,
+            88.02,
+            89.14
+          ]
+        },
+        {
+          "group": "Sectors",
+          "label": "Industrials",
+          "symbol": "XLI",
+          "change": 1.43,
+          "closes": [
+            162.46,
+            163.53,
+            162.15,
+            159.19,
+            160.12,
+            163.64,
+            165.98
+          ]
+        },
+        {
+          "group": "Sectors",
+          "label": "Materials",
+          "symbol": "XLB",
+          "change": 1.01,
+          "closes": [
+            49.75,
+            49.86,
+            49.1,
+            48.0,
+            47.94,
+            48.47,
+            48.96
+          ]
+        },
+        {
+          "group": "Sectors",
+          "label": "Utilities",
+          "symbol": "XLU",
+          "change": 0.59,
+          "closes": [
+            42.88,
+            41.81,
+            42.15,
+            41.89,
+            41.96,
+            42.72,
+            42.97
+          ]
+        },
+        {
+          "group": "Sectors",
+          "label": "Real Estate",
+          "symbol": "XLRE",
+          "change": 0.2,
+          "closes": [
+            43.37,
+            43.57,
+            43.54,
+            43.51,
+            43.76,
+            44.21,
+            44.3
+          ]
+        },
+        {
+          "group": "Sectors",
+          "label": "Communication Services",
+          "symbol": "XLC",
+          "change": 2.58,
+          "closes": [
+            109.53,
+            110.98,
+            108.85,
+            108.01,
+            108.8,
+            111.12,
+            113.99
+          ]
+        }
+      ]
+    },
+    {
+      "id": "outlook",
+      "title": "Outlook",
+      "content": "<h3>24–48 Hours</h3>\n<ul>\n<li><strong>Starship Flight 16</strong> retry after fuel leak; success would mark key SpaceX milestone.</li>\n<li><strong>House vote</strong> on AI chip export curbs; Nvidia’s $5/GPU-hour rental model may soften resistance.</li>\n<li><strong>Defense bill</strong> impasse persists; shutdown risk grows if unresolved.</li>\n</ul>\n<h3>Next Week</h3>\n<ul>\n<li>Year-end <strong>market volatility</strong> likely as AI debt fears and 4.98% yields pressure stocks.</li>\n<li><strong>Gaza winter crisis</strong> may escalate diplomatic pressure; watch UN responses.</li>\n</ul>\n<h3>Next Month</h3>\n<ul>\n<li><strong>CFP semifinals</strong> and NFL playoff races sharpen.</li>\n<li><strong>China fiscal stimulus</strong> details could shift commodity and equity sentiment.</li>\n</ul>\n<p>Uncertainty: House amendments, Starship outcome, holiday trading thinness.</p>",
+      "order": 9
+    }
+  ],
+  "model": "deepseek/deepseek-v4-flash-0731",
+  "usage": {
+    "prompt_tokens": 44699,
+    "completion_tokens": 4570,
+    "cost": 0.004221872000000001
+  },
+  "promptVersions": {
+    "major-events-editor": "2.0.0",
+    "political-analyst": "2.3.0",
+    "financial-analyst": "2.5.0",
+    "tech-analyst": "1.0.0",
+    "entertainment-curator": "1.10.0",
+    "sports-analyst": "1.2.0",
+    "music-curator": "2.3.0",
+    "stock-analyst": "3.2.0",
+    "synthesis-agent": "4.4.0",
+    "outlook-agent": "1.11.0"
+  },
+  "theme": {
+    "name": "Cold Engine",
+    "note": "A policy crackdown stalls launches and markets — the page runs steel-blue and tight, like a machine waiting for fuel.",
+    "mood": "tense",
+    "hero": "centered",
+    "sections": {
+      "major-events": {
+        "card": "timeline",
+        "layout": "grid-2"
+      },
+      "political-news": {
+        "card": "outline",
+        "layout": "stack"
+      },
+      "financial-news": {
+        "card": "stat",
+        "layout": "feature"
+      },
+      "tech-news": {
+        "card": "numbered",
+        "layout": "stack"
+      },
+      "entertainment-news": {
+        "card": "split",
+        "layout": "masonry"
+      },
+      "sports": {
+        "card": "banner",
+        "layout": "grid-2"
+      },
+      "music-releases": {
+        "card": "plain",
+        "layout": "stack"
+      },
+      "stock-analysis": {
+        "card": "stat",
+        "layout": "grid-3"
+      },
+      "outlook": {
+        "card": "tile",
+        "layout": "stack"
+      }
+    },
+    "css": "/* theme: Cold Engine | A policy crackdown stalls launches and markets — the page runs steel-blue and tight, like a machine waiting for fuel. */\n/* mood: tense */\n/* layout: hero=centered; major-events=timeline/grid-2; political-news=outline/stack; financial-news=stat/feature; tech-news=numbered/stack; entertainment-news=split/masonry; sports=banner/grid-2; music-releases=plain/stack; stock-analysis=stat/grid-3; outlook=tile/stack */\n\n.diary-page {\n  --paper: #1d1607;\n  --paper-alt: #26200f;\n  --ink: #f5ecd7;\n  --ink-soft: #e6d9ba;\n  --muted: #bdaa80;\n  --accent: #ffad33;\n  --accent-ink: #1d1607;\n  --rule: #4a3f1d;\n  --font-display: var(--ff-archivo-black), sans-serif;\n  --font-body: var(--ff-newsreader), Georgia, serif;\n  --font-ui: var(--ff-space-grotesk), system-ui, sans-serif;\n}\n\n.diary-page .diary-hero {\n  background: var(--paper-alt);\n  border-bottom: 2px solid var(--accent);\n}\n\n.diary-page[data-hero=\"centered\"] .diary-hero-inner {\n  position: relative;\n  padding-block: 3rem 4rem;\n}\n\n.diary-page[data-hero=\"centered\"] .diary-hero-inner::before {\n  content: \"\";\n  position: absolute;\n  top: 1.5rem;\n  left: 50%;\n  transform: translateX(-50%);\n  width: 4rem;\n  height: 4rem;\n  border: 3px solid var(--accent);\n  border-top-color: transparent;\n  border-radius: 50%;\n  animation: diary-hold 3s ease-in-out infinite;\n}\n\n@keyframes diary-hold {\n  0%, 100% { transform: translateX(-50%) rotate(0deg); }\n  50% { transform: translateX(-50%) rotate(180deg); }\n}\n\n.diary-page .diary-kicker {\n  margin-top: 3.5rem;\n  font-family: var(--font-ui);\n  font-size: 0.85rem;\n  font-weight: 600;\n  letter-spacing: 0.4em;\n  text-transform: uppercase;\n  color: var(--accent);\n}\n\n.diary-page .diary-title {\n  font-family: var(--font-display);\n  font-size: clamp(2.4rem, 6vw, 4.5rem);\n  font-weight: 400;\n  line-height: 1.1;\n  letter-spacing: -0.02em;\n  text-transform: uppercase;\n  color: var(--ink);\n  max-width: 22ch;\n}\n\n.diary-page .diary-summary {\n  font-size: clamp(1.1rem, 2vw, 1.35rem);\n  line-height: 1.6;\n  color: var(--ink-soft);\n  max-width: 40rem;\n}\n\n.diary-page .diary-theme-note {\n  font-family: var(--font-ui);\n  font-size: 0.85rem;\n  color: var(--muted);\n}\n\n.diary-page .diary-theme-name {\n  background: var(--accent);\n  color: var(--accent-ink);\n  font-weight: 700;\n  letter-spacing: 0.12em;\n  text-transform: uppercase;\n}\n\n.diary-page .diary-crumbs a {\n  color: var(--muted);\n}\n\n.diary-page .diary-crumbs a:hover {\n  color: var(--accent);\n}\n\n.diary-page .diary-toc {\n  background: var(--paper);\n  border-bottom: 1px solid var(--rule);\n}\n\n.diary-page .diary-toc-link,\n.diary-page .diary-toc-top,\n.diary-page .diary-toc-bottom {\n  color: var(--muted);\n}\n\n.diary-page .diary-toc-link:hover,\n.diary-page .diary-toc-top:hover,\n.diary-page .diary-toc-bottom:hover,\n.diary-page .diary-toc-link.is-active {\n  color: var(--ink);\n}\n\n.diary-page .diary-toc-number {\n  color: var(--accent);\n}\n\n@media (min-width: 1024px) {\n  .diary-page .diary-toc {\n    background: none;\n  }\n\n  .diary-page .diary-toc-list {\n    border-left: 1px solid var(--rule);\n  }\n\n  .diary-page .diary-toc-link.is-active {\n    border-left-color: var(--accent);\n  }\n}\n\n.diary-page .diary-section {\n  border-top: 1px solid var(--rule);\n}\n\n.diary-page .diary-section-number {\n  color: var(--accent);\n  font-weight: 700;\n}\n\n.diary-page .diary-section-title {\n  font-family: var(--font-display);\n  font-weight: 400;\n  text-transform: uppercase;\n  letter-spacing: 0.02em;\n  color: var(--ink);\n}\n\n.diary-page .diary-section-head {\n  border-bottom: 3px solid var(--accent);\n  padding-bottom: 0.75rem;\n  margin-bottom: 2rem;\n}\n\n.diary-page .diary-prose {\n  color: var(--ink-soft);\n}\n\n.diary-page .diary-prose a {\n  color: var(--accent);\n}\n\n.diary-page .diary-prose a:hover {\n  color: var(--ink);\n}\n\n.diary-page .diary-prose strong {\n  color: var(--ink);\n}\n\n.diary-page .diary-prose blockquote {\n  color: var(--ink);\n}\n\n.diary-page .diary-prose ul > li::before {\n  background: var(--accent);\n}\n\n.diary-page .diary-prose ol > li::marker {\n  color: var(--accent);\n}\n\n.diary-page .diary-card-title {\n  font-family: var(--font-display);\n  font-weight: 400;\n  color: var(--ink);\n}\n\n.diary-page .diary-card-lede {\n  color: var(--ink);\n}\n\n/* Timeline cards for major events */\n.diary-page [data-card=\"timeline\"] .diary-card-inner {\n  padding-left: 2rem;\n  border-left: 3px solid var(--rule);\n}\n\n.diary-page [data-card=\"timeline\"] .diary-card-inner::before {\n  content: \"\";\n  position: absolute;\n  left: -0.55rem;\n  top: 0.4rem;\n  width: 0.9rem;\n  height: 0.9rem;\n  background: var(--accent);\n  border: 3px solid var(--paper);\n  border-radius: 50%;\n  box-shadow: none;\n}\n\n.diary-page [data-card=\"timeline\"] .diary-card-title {\n  font-size: 1.15rem;\n  line-height: 1.3;\n}\n\n/* Outline cards for political news */\n.diary-page [data-card=\"outline\"] .diary-card-inner {\n  padding: 1.75rem;\n  border: 2px solid var(--rule);\n  border-radius: 0;\n  background: transparent;\n}\n\n.diary-page [data-card=\"outline\"] .diary-card-title {\n  font-size: 1.5rem;\n}\n\n/* Stat cards for financial news and stock analysis */\n.diary-page [data-card=\"stat\"] .diary-card-inner {\n  padding-top: 1rem;\n  border-top: 4px solid var(--accent);\n}\n\n.diary-page [data-card=\"stat\"] .diary-card-figure {\n  font-family: var(--font-display);\n  font-weight: 400;\n  font-size: clamp(2.5rem, 14cqi, 4rem);\n  color: var(--accent);\n}\n\n/* Numbered cards for tech news */\n.diary-page [data-card=\"numbered\"] .diary-card-index {\n  font-family: var(--font-display);\n  font-weight: 400;\n  font-size: 2.75rem;\n  color: var(--accent);\n}\n\n/* Split cards for entertainment */\n.diary-page [data-card=\"split\"] .diary-card-inner {\n  border-top: 3px solid var(--accent);\n  padding-top: 1.5rem;\n}\n\n/* Banner cards for sports */\n.diary-page [data-card=\"banner\"] .diary-card-inner {\n  border: 2px solid var(--rule);\n  border-radius: 0;\n}\n\n.diary-page [data-card=\"banner\"] .diary-card-title {\n  background: var(--accent);\n  color: var(--accent-ink);\n  font-family: var(--font-ui);\n  font-size: 1rem;\n  font-weight: 700;\n  letter-spacing: 0.08em;\n  text-transform: uppercase;\n  padding: 0.9rem 1.25rem;\n}\n\n.diary-page [data-card=\"banner\"] .diary-card-body {\n  padding: 1.25rem;\n}\n\n.diary-page [data-card=\"banner\"] .diary-card-thread {\n  margin: 1rem 1.25rem 0;\n}\n\n/* Tile cards for outlook */\n.diary-page [data-card=\"tile\"] .diary-card-inner {\n  padding: 1.75rem;\n  background: var(--paper-alt);\n  border-left: 4px solid var(--accent);\n}\n\n.diary-page .diary-card-thread {\n  border-color: var(--accent);\n  color: var(--accent);\n  font-family: var(--font-ui);\n  font-weight: 600;\n}\n\n.diary-page .diary-card-thread:hover {\n  background: var(--accent);\n  color: var(--accent-ink);\n}\n\n/* Market sparklines */\n.diary-page .diary-markets {\n  gap: 0.65rem;\n}\n\n.diary-page .diary-spark {\n  background: var(--paper-alt);\n  border: 1px solid var(--rule);\n}\n\n.diary-page .diary-spark-label {\n  color: var(--muted);\n}\n\n.diary-page .diary-spark-value {\n  color: var(--ink);\n}\n\n.diary-page .diary-spark.is-up {\n  color: var(--ink);\n}\n\n.diary-page .diary-spark.is-down {\n  color: var(--accent);\n}\n\n/* Drop cap in accent */\n.diary-page .diary-section:first-child .diary-card--plain:first-child .diary-prose > p:first-of-type::first-letter {\n  color: var(--accent);\n}\n\n/* Footer */\n.diary-page .diary-footer {\n  border-top: 2px solid var(--accent);\n  color: var(--muted);\n}\n\n.diary-page .diary-footer a {\n  color: var(--ink);\n}\n\n.diary-page .diary-footer a:hover {\n  color: var(--accent);\n}\n\n/* Masonry adjustments */\n.diary-page .diary-stories--masonry {\n  column-gap: 1.75rem;\n}\n\n@media (min-width: 1024px) {\n  .diary-page .diary-hero-inner {\n    padding-block: 3rem 4.5rem;\n  }\n}"
+  },
+  "threads": [
+    {
+      "id": "nvidia-congressional-scrutiny",
+      "title": "Nvidia's congressional scrutiny",
+      "story": "political-news/1",
+      "day": 13,
+      "follows": [
+        "2026-11-28/political-news/1",
+        "2026-12-03/financial-news/1",
+        "2026-12-05/financial-news/1",
+        "2026-12-06/financial-news/1",
+        "2026-12-07/financial-news/1",
+        "2026-12-08/financial-news/2",
+        "2026-12-09/financial-news/1",
+        "2026-12-10/financial-news/1",
+        "2026-12-11/financial-news/1",
+        "2026-12-13/financial-news/1",
+        "2026-12-16/financial-news/1",
+        "2026-12-17/financial-news/1"
+      ]
+    },
+    {
+      "id": "nvidia-congressional-scrutiny",
+      "title": "Nvidia's congressional scrutiny",
+      "story": "financial-news/1",
+      "day": 13,
+      "follows": [
+        "2026-11-28/political-news/1",
+        "2026-12-03/financial-news/1",
+        "2026-12-05/financial-news/1",
+        "2026-12-06/financial-news/1",
+        "2026-12-07/financial-news/1",
+        "2026-12-08/financial-news/2",
+        "2026-12-09/financial-news/1",
+        "2026-12-10/financial-news/1",
+        "2026-12-11/financial-news/1",
+        "2026-12-13/financial-news/1",
+        "2026-12-16/financial-news/1",
+        "2026-12-17/financial-news/1"
+      ]
+    },
+    {
+      "id": "dunesday-box-office",
+      "title": "'Dunesday' box office",
+      "story": "entertainment-news/1",
+      "day": 4,
+      "follows": [
+        "2026-12-13/entertainment-news/1",
+        "2026-12-14/entertainment-news/1",
+        "2026-12-17/entertainment-news/1"
+      ]
+    }
+  ]
+}
